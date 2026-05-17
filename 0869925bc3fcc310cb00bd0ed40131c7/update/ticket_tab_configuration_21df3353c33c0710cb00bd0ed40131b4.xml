@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="ticket_tab_configuration">
+    <ticket_tab_configuration action="INSERT_OR_UPDATE">
+        <advanced>false</advanced>
+        <order>30</order>
+        <parent display_value="x_431217_wem_plusvalia">af7fb397c33c0710cb00bd0ed4013101</parent>
+        <script><![CDATA[/** * The script should evaluate true/false or `answer` populated with true/false which validates if a tab is visible  * The `current` object refers to the current Task(extension) record  **/ ]]></script>
+        <sys_class_name>ticket_tab_configuration</sys_class_name>
+        <sys_created_by>aes.creator</sys_created_by>
+        <sys_created_on>2026-05-17 16:57:50</sys_created_on>
+        <sys_id>21df3353c33c0710cb00bd0ed40131b4</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="WEM" source="x_431217_wem">0869925bc3fcc310cb00bd0ed40131c7</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="WEM">0869925bc3fcc310cb00bd0ed40131c7</sys_scope>
+        <sys_update_name>ticket_tab_configuration_21df3353c33c0710cb00bd0ed40131b4</sys_update_name>
+        <sys_updated_by>aes.creator</sys_updated_by>
+        <sys_updated_on>2026-05-17 16:57:50</sys_updated_on>
+        <tab_name>Details</tab_name>
+        <table>x_431217_wem_plusvalia</table>
+        <type>variable_summary</type>
+        <visible/>
+        <widget/>
+        <widget_param/>
+    </ticket_tab_configuration>
+    <sys_translated_text action="delete_multiple" query="documentkey=21df3353c33c0710cb00bd0ed40131b4"/>
+</record_update>

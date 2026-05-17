@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_ui_form_sections form_id="3d57aa5bc3700710cb00bd0ed401316b" sys_domain="global" table="x_431217_wem_plusvalia" version="3">
+        <sys_ui_form_section action="INSERT_OR_UPDATE">
+            <position>0</position>
+            <sys_created_by>aes.creator</sys_created_by>
+            <sys_created_on>2026-05-17 10:30:45</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>7557aa5bc3700710cb00bd0ed4013171</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_overrides/>
+            <sys_ui_form display_value="x_431217_wem_plusvalia" name="x_431217_wem_plusvalia" sys_domain="global" view="Default view">3d57aa5bc3700710cb00bd0ed401316b</sys_ui_form>
+            <sys_ui_section caption="NULL" display_value="" name="x_431217_wem_plusvalia" sys_domain="global" view="Default view">75cad21bc3fcc310cb00bd0ed40131ca</sys_ui_section>
+            <sys_updated_by>aes.creator</sys_updated_by>
+            <sys_updated_on>2026-05-17 10:30:45</sys_updated_on>
+        </sys_ui_form_section>
+        <sys_ui_form_section action="INSERT_OR_UPDATE">
+            <position>1</position>
+            <sys_created_by>aes.creator</sys_created_by>
+            <sys_created_on>2026-05-17 10:30:45</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>fd57aa5bc3700710cb00bd0ed4013172</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_overrides/>
+            <sys_ui_form display_value="x_431217_wem_plusvalia" name="x_431217_wem_plusvalia" sys_domain="global" view="Default view">3d57aa5bc3700710cb00bd0ed401316b</sys_ui_form>
+            <sys_ui_section caption="Notes" display_value="Notes" name="x_431217_wem_plusvalia" sys_domain="global" view="Default view">b5576a5bc3700710cb00bd0ed40131d4</sys_ui_section>
+            <sys_updated_by>aes.creator</sys_updated_by>
+            <sys_updated_on>2026-05-17 10:30:45</sys_updated_on>
+        </sys_ui_form_section>
+        <sys_ui_form action="INSERT_OR_UPDATE">
+            <name>x_431217_wem_plusvalia</name>
+            <roles/>
+            <sys_class_name>sys_ui_form</sys_class_name>
+            <sys_created_by>aes.creator</sys_created_by>
+            <sys_created_on>2026-05-17 10:30:45</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>3d57aa5bc3700710cb00bd0ed401316b</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>x_431217_wem_plusvalia</sys_name>
+            <sys_overrides/>
+            <sys_package display_value="WEM" source="x_431217_wem">0869925bc3fcc310cb00bd0ed40131c7</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="WEM">0869925bc3fcc310cb00bd0ed40131c7</sys_scope>
+            <sys_update_name>sys_ui_form_sections_3d57aa5bc3700710cb00bd0ed401316b</sys_update_name>
+            <sys_updated_by>aes.creator</sys_updated_by>
+            <sys_updated_on>2026-05-17 10:30:45</sys_updated_on>
+            <sys_user/>
+            <view display_value="Default view" name="NULL">Default view</view>
+            <view_name/>
+        </sys_ui_form>
+    </sys_ui_form_sections>
+</record_update>

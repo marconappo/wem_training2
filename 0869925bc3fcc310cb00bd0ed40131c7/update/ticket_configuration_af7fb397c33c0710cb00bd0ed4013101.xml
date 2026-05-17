@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="ticket_configuration">
+    <ticket_configuration action="INSERT_OR_UPDATE">
+        <action_widget/>
+        <action_widget_param/>
+        <active>true</active>
+        <advanced>false</advanced>
+        <description_field>nombre_y_apellidos</description_field>
+        <info_fields>nif_nie_dni,correo_electronico,telefono,tiene_un_documento_publico_notarial,es_consecuencia_de_un_fallecimiento,documentacion_que_aporta</info_fields>
+        <info_widget/>
+        <info_widget_param/>
+        <show_description/>
+        <state_field>state</state_field>
+        <sys_class_name>ticket_configuration</sys_class_name>
+        <sys_created_by>aes.creator</sys_created_by>
+        <sys_created_on>2026-05-17 16:57:19</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>af7fb397c33c0710cb00bd0ed4013101</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_431217_wem_plusvalia</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="WEM" source="x_431217_wem">0869925bc3fcc310cb00bd0ed40131c7</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="WEM">0869925bc3fcc310cb00bd0ed40131c7</sys_scope>
+        <sys_update_name>ticket_configuration_af7fb397c33c0710cb00bd0ed4013101</sys_update_name>
+        <sys_updated_by>aes.creator</sys_updated_by>
+        <sys_updated_on>2026-05-17 16:57:19</sys_updated_on>
+        <table>x_431217_wem_plusvalia</table>
+    </ticket_configuration>
+</record_update>
