@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="ais_search_profile_ais_search_source_m2m">
+    <ais_search_profile_ais_search_source_m2m action="INSERT_OR_UPDATE">
+        <exclude_attachments_in_now_assist_genius_results>false</exclude_attachments_in_now_assist_genius_results>
+        <exclude_in_now_assist_genius_results>false</exclude_in_now_assist_genius_results>
+        <exclude_in_regular_search>false</exclude_in_regular_search>
+        <profile display_value="wem Search Profile">b79bda9fd1fcc3104e1c3db52e22dc57</profile>
+        <search_source display_value="Plusvalia">0eab12dfc3fcc310cb00bd0ed40131d8</search_source>
+        <sys_class_name>ais_search_profile_ais_search_source_m2m</sys_class_name>
+        <sys_created_by>aes.creator</sys_created_by>
+        <sys_created_on>2026-05-17 09:39:43</sys_created_on>
+        <sys_id>82ab12dfc3fcc310cb00bd0ed40131df</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>wem Search Profile.Plusvalia</sys_name>
+        <sys_package display_value="WEM" source="x_431217_wem">0869925bc3fcc310cb00bd0ed40131c7</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="WEM">0869925bc3fcc310cb00bd0ed40131c7</sys_scope>
+        <sys_update_name>ais_search_profile_ais_search_source_m2m_82ab12dfc3fcc310cb00bd0ed40131df</sys_update_name>
+        <sys_updated_by>aes.creator</sys_updated_by>
+        <sys_updated_on>2026-05-17 09:39:43</sys_updated_on>
+    </ais_search_profile_ais_search_source_m2m>
+</record_update>
